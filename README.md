@@ -17,7 +17,7 @@ Vital is a single-file health calculator with four tabs: BMI (with visual scale)
 Download or clone the repo. Open index.html in a browser. No build step required.
 
 ## Live demo
-placeholder text "https://"
+https://kingimperio.github.io/vital/
 
 ## Part of
 
